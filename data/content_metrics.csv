@@ -1,0 +1,2 @@
+content_id,campaign_id,platform,content_type,published_at,analysis_window_start,analysis_window_end,views,likes,comments,shares,saves,new_followers,watch_time_seconds,average_photos_viewed,traffic_for_you_pct,traffic_other_pct,traffic_profile_pct,traffic_following_pct,traffic_search_pct,source_type,notes
+tiktok_post_001,photography_academy_anonymized,tiktok,photo_carousel,2026-12-15 10:23,2026-12-15,2026-12-21,18500,1117,10,21,80,18,33093,1.4,95.2,2.5,1.7,0.4,0.2,dashboard_screenshot,"First seven days after publication; TikTok Studio post-level analysis."
