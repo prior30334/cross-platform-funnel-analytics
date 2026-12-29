@@ -1,6 +1,6 @@
 # Data notes
 
-`campaign_metrics.csv` is an anonymized, period-level dataset created for portfolio analysis. It now includes X, Reddit, TikTok, Instagram, and the external funnel.
+`campaign_metrics.csv` is an anonymized, period-level dataset created for portfolio analysis. It now includes X, Reddit, TikTok, Instagram, Facebook, and the external funnel.
 
 `paid_ads.csv` stores ad-level delivery and cost data. The available paid campaign is a Meta placement running on Instagram and Facebook. Its conversion fields are intentionally blank because the source evidence does not attribute sign-ups or revenue directly to the ad.
 
@@ -10,7 +10,7 @@
 
 - `campaign_id`: anonymized campaign identifier.
 - `period_start`, `period_end`: reporting window for the metric.
-- `platform`: `x`, `reddit`, `tiktok`, `instagram`, or `external_funnel`.
+- `platform`: `x`, `reddit`, `tiktok`, `instagram`, `facebook`, or `external_funnel`.
 - `stage`: funnel stage represented by the metric.
 - `metric_name`: normalized metric name.
 - `value`: numeric value of the metric.
