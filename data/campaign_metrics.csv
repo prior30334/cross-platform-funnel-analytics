@@ -41,4 +41,15 @@ photography_academy_anonymized,2026-11-30,2026-12-27,tiktok,traffic,traffic_prof
 photography_academy_anonymized,2026-11-29,2026-12-28,instagram,awareness,content_views,42673,count,-1.4,dashboard_screenshot,Instagram account summary for the 30-day reporting window.
 photography_academy_anonymized,2026-11-29,2026-12-28,instagram,audience,followers,1162,count,13.7,dashboard_screenshot,Instagram follower snapshot at the end of the reporting window.
 photography_academy_anonymized,2026-11-29,2026-12-28,instagram,audience,net_followers,137,count,,dashboard_screenshot,Net new Instagram followers in the reporting window.
+photography_academy_anonymized,2026-12-01,2026-12-28,facebook,awareness,content_views,68750,count,1857,dashboard_screenshot,Facebook total views for the 1 Dec to 28 Dec reporting window.
+photography_academy_anonymized,2026-12-01,2026-12-28,facebook,engagement,three_second_plays,4711,count,269,dashboard_screenshot,Facebook video plays reaching three seconds.
+photography_academy_anonymized,2026-12-01,2026-12-28,facebook,engagement,one_minute_plays,17,count,100,dashboard_screenshot,Facebook video plays reaching one minute.
+photography_academy_anonymized,2026-12-01,2026-12-28,facebook,engagement,watch_time_seconds,51780,seconds,259,dashboard_screenshot,Facebook total watch time of 14 hours and 23 minutes.
+photography_academy_anonymized,2026-12-01,2026-12-28,facebook,traffic,views_from_followers_pct,3.1,percent,,dashboard_screenshot,Share of Facebook views from followers.
+photography_academy_anonymized,2026-12-01,2026-12-28,facebook,traffic,views_from_non_followers_pct,96.9,percent,,dashboard_screenshot,Share of Facebook views from non-followers.
+photography_academy_anonymized,2026-12-01,2026-12-28,facebook,content_mix,various_photos_pct,71.1,percent,,dashboard_screenshot,Share of views from multiple-photo posts.
+photography_academy_anonymized,2026-12-01,2026-12-28,facebook,content_mix,reels_pct,15.5,percent,,dashboard_screenshot,Share of views from Reels.
+photography_academy_anonymized,2026-12-01,2026-12-28,facebook,content_mix,links_pct,6.7,percent,,dashboard_screenshot,Share of views from link posts.
+photography_academy_anonymized,2026-12-01,2026-12-28,facebook,content_mix,photos_pct,5.5,percent,,dashboard_screenshot,Share of views from photo posts.
+photography_academy_anonymized,2026-12-01,2026-12-28,facebook,content_mix,multimedia_files_pct,1.1,percent,,dashboard_screenshot,Share of views from other multimedia posts.
 
