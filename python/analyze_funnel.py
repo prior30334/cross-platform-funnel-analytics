@@ -356,6 +356,22 @@ def build_kpis(connection: sqlite3.Connection) -> dict[str, Any]:
         "watch_time_hours": round(content_post["watch_time_seconds"] / 3600, 2),
         "for_you_pct": content_post["traffic_for_you_pct"],
     }
+    facebook = {
+        "content_views": int(value(connection, "facebook", "content_views")),
+        "three_second_plays": int(
+            value(connection, "facebook", "three_second_plays")
+        ),
+        "one_minute_plays": int(value(connection, "facebook", "one_minute_plays")),
+        "watch_time_hours": round(
+            value(connection, "facebook", "watch_time_seconds") / 3600, 2
+        ),
+        "views_from_non_followers_pct": value(
+            connection, "facebook", "views_from_non_followers_pct"
+        ),
+        "reported_views_growth_pct": growth(
+            connection, "facebook", "content_views"
+        ),
+    }
 
     return {
         "x": {
@@ -392,6 +408,7 @@ def build_kpis(connection: sqlite3.Connection) -> dict[str, Any]:
             "net_followers": int(value(connection, "instagram", "net_followers")),
             "reported_follower_growth_pct": growth(connection, "instagram", "followers"),
         },
+        "facebook": facebook,
         "paid_media": paid_media,
         "tiktok_content": tiktok_content,
         "funnel": {
@@ -417,6 +434,7 @@ def print_summary(kpis: dict[str, Any]) -> None:
     reddit = kpis["reddit"]
     tiktok = kpis["tiktok"]
     instagram = kpis["instagram"]
+    facebook = kpis["facebook"]
     paid_media = kpis["paid_media"]
     tiktok_content = kpis["tiktok_content"]
     funnel = kpis["funnel"]
@@ -448,6 +466,18 @@ def print_summary(kpis: dict[str, Any]) -> None:
     print(f"  Net followers:           {instagram['net_followers']:,}")
     print(
         f"  Reported follower growth: {instagram['reported_follower_growth_pct']:.1f}%"
+    )
+
+    print("\nFacebook account")
+    print(f"  Content views:           {facebook['content_views']:,}")
+    print(f"  Three-second plays:      {facebook['three_second_plays']:,}")
+    print(f"  One-minute plays:        {facebook['one_minute_plays']:,}")
+    print(f"  Watch time:              {facebook['watch_time_hours']:.2f} hours")
+    print(
+        f"  Non-follower views:      {facebook['views_from_non_followers_pct']:.1f}%"
+    )
+    print(
+        f"  Reported view growth:    {facebook['reported_views_growth_pct']:.0f}%"
     )
 
     print("\nPaid media")
