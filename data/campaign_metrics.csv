@@ -29,4 +29,16 @@ photography_academy_anonymized,2026-11-29,2026-12-29,external_funnel,revenue,mes
 photography_academy_anonymized,2026-11-29,2026-12-29,external_funnel,revenue,content_sales_net_revenue,92.8,USD,100,dashboard_screenshot,Net revenue attributed to publications or content sales.
 photography_academy_anonymized,2026-11-29,2026-12-29,external_funnel,revenue,tips_net_revenue,24.8,USD,100,dashboard_screenshot,Net revenue attributed to tips.
 photography_academy_anonymized,2026-11-29,2026-12-29,external_funnel,revenue,subscription_net_revenue,0,USD,100,dashboard_screenshot,No subscription revenue shown in the dashboard window.
+photography_academy_anonymized,2026-11-30,2026-12-27,tiktok,awareness,content_views,45600,count,3.8,dashboard_screenshot,TikTok account summary for the 30 Nov to 27 Dec reporting window.
+photography_academy_anonymized,2026-11-30,2026-12-27,tiktok,traffic,profile_visits,623,count,17.1,dashboard_screenshot,TikTok profile visits in the account summary.
+photography_academy_anonymized,2026-11-30,2026-12-27,tiktok,engagement,likes,3100,count,-21.1,dashboard_screenshot,TikTok likes in the account summary.
+photography_academy_anonymized,2026-11-30,2026-12-27,tiktok,engagement,comments,147,count,-41.2,dashboard_screenshot,TikTok comments in the account summary.
+photography_academy_anonymized,2026-11-30,2026-12-27,tiktok,engagement,shares,88,count,-40.5,dashboard_screenshot,TikTok shares in the account summary.
+photography_academy_anonymized,2026-11-30,2026-12-27,tiktok,monetization,estimated_rewards,5.02,USD,-21.3,dashboard_screenshot,Estimated rewards shown in the TikTok account summary.
+photography_academy_anonymized,2026-11-30,2026-12-27,tiktok,traffic,traffic_for_you_pct,56.7,percent,,dashboard_screenshot,Traffic source share from the TikTok account summary.
+photography_academy_anonymized,2026-11-30,2026-12-27,tiktok,traffic,traffic_search_pct,38.7,percent,,dashboard_screenshot,Traffic source share from the TikTok account summary.
+photography_academy_anonymized,2026-11-30,2026-12-27,tiktok,traffic,traffic_profile_pct,4.1,percent,,dashboard_screenshot,Traffic source share from the TikTok account summary.
+photography_academy_anonymized,2026-11-29,2026-12-28,instagram,awareness,content_views,42673,count,-1.4,dashboard_screenshot,Instagram account summary for the 30-day reporting window.
+photography_academy_anonymized,2026-11-29,2026-12-28,instagram,audience,followers,1162,count,13.7,dashboard_screenshot,Instagram follower snapshot at the end of the reporting window.
+photography_academy_anonymized,2026-11-29,2026-12-28,instagram,audience,net_followers,137,count,,dashboard_screenshot,Net new Instagram followers in the reporting window.
 
