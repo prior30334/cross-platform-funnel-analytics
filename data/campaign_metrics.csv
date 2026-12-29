@@ -1,0 +1,32 @@
+campaign_id,period_start,period_end,platform,stage,metric_name,value,unit,comparison_growth_pct,source_type,notes
+photography_academy_anonymized,2026-12-02,2026-12-29,x,awareness,impressions,43800,count,787,dashboard_screenshot,Four-week X dashboard view.
+photography_academy_anonymized,2026-12-02,2026-12-29,x,engagement,interactions,2900,count,2000,dashboard_screenshot,Total X interactions.
+photography_academy_anonymized,2026-12-02,2026-12-29,x,engagement,engagement_rate,6.6,percent,162,dashboard_screenshot,Reported engagement rate.
+photography_academy_anonymized,2026-12-02,2026-12-29,x,traffic,profile_visits,579,count,1000,dashboard_screenshot,X profile visits.
+photography_academy_anonymized,2026-12-02,2026-12-29,x,engagement,likes,1800,count,2000,dashboard_screenshot,X likes.
+photography_academy_anonymized,2026-12-02,2026-12-29,x,engagement,reposts,117,count,1000,dashboard_screenshot,X reposts.
+photography_academy_anonymized,2026-12-02,2026-12-29,x,engagement,bookmarks,372,count,2000,dashboard_screenshot,X bookmarks.
+photography_academy_anonymized,2026-12-02,2026-12-29,x,engagement,replies,20,count,566,dashboard_screenshot,X replies.
+photography_academy_anonymized,2026-12-02,2026-12-29,x,engagement,shares,1,count,10000,dashboard_screenshot,X shares.
+photography_academy_anonymized,2026-12-01,2026-12-29,reddit,distribution,posts_published,29,count,,public_profile_review,Public posts visible in the December profile history.
+photography_academy_anonymized,2026-12-01,2026-12-29,reddit,distribution,communities_reached,24,count,,public_profile_review,Communities shown in the public profile activity.
+photography_academy_anonymized,2026-12-01,2026-12-29,reddit,distribution,posts_visible,22,count,,public_profile_review,Posts that remained publicly accessible in the reviewed history.
+photography_academy_anonymized,2026-12-01,2026-12-29,reddit,distribution,posts_removed,7,count,,public_profile_review,Posts marked removed by moderators or platform filters.
+photography_academy_anonymized,2026-12-29,2026-12-29,reddit,audience,followers_snapshot,127,count,,public_profile_review,Public follower count at the time of review.
+photography_academy_anonymized,2026-12-29,2026-12-29,reddit,engagement,post_karma,3191,count,,public_profile_review,Public post karma snapshot.
+photography_academy_anonymized,2026-12-29,2026-12-29,reddit,engagement,comment_karma,59,count,,public_profile_review,Public comment karma snapshot.
+photography_academy_anonymized,2026-12-29,2026-12-29,reddit,engagement,contributions,92,count,,public_profile_review,Public contribution count snapshot.
+photography_academy_anonymized,2026-11-29,2026-12-29,external_funnel,traffic,profile_visitors,4627,count,7485.2,dashboard_screenshot,Profile visitors in the 30-day dashboard window.
+photography_academy_anonymized,2026-11-29,2026-12-29,external_funnel,engagement,content_views,4292,count,14206.7,dashboard_screenshot,Publication or content views.
+photography_academy_anonymized,2026-11-29,2026-12-29,external_funnel,conversion,new_subscription_signups,64,count,3100,dashboard_screenshot,New subscription events; not labeled as paid subscriptions.
+photography_academy_anonymized,2026-11-29,2026-12-29,external_funnel,retention,renewals,0,count,,dashboard_screenshot,No renewals shown in the dashboard window.
+photography_academy_anonymized,2026-11-29,2026-12-29,external_funnel,monetization,monetized_messages,67,count,100,dashboard_screenshot,Messages associated with monetization activity.
+photography_academy_anonymized,2026-11-29,2026-12-29,external_funnel,content,publications,20,count,100,dashboard_screenshot,Published content count.
+photography_academy_anonymized,2026-11-29,2026-12-29,external_funnel,benchmark,creator_rank_top,17,top_percent,,dashboard_screenshot,Account was shown in the top 17 percent of creators.
+photography_academy_anonymized,2026-11-29,2026-12-29,external_funnel,revenue,gross_revenue,774,USD,100,dashboard_screenshot,Gross revenue reported by the dashboard.
+photography_academy_anonymized,2026-11-29,2026-12-29,external_funnel,revenue,net_revenue,619.2,USD,100,dashboard_screenshot,Net revenue reported by the dashboard.
+photography_academy_anonymized,2026-11-29,2026-12-29,external_funnel,revenue,messages_net_revenue,501.6,USD,100,dashboard_screenshot,Net revenue attributed to messages.
+photography_academy_anonymized,2026-11-29,2026-12-29,external_funnel,revenue,content_sales_net_revenue,92.8,USD,100,dashboard_screenshot,Net revenue attributed to publications or content sales.
+photography_academy_anonymized,2026-11-29,2026-12-29,external_funnel,revenue,tips_net_revenue,24.8,USD,100,dashboard_screenshot,Net revenue attributed to tips.
+photography_academy_anonymized,2026-11-29,2026-12-29,external_funnel,revenue,subscription_net_revenue,0,USD,100,dashboard_screenshot,No subscription revenue shown in the dashboard window.
+
