@@ -1,0 +1,3 @@
+# The analysis script uses only Python's standard library.
+# Optional tooling for future notebooks or dashboards can be added here.
+
