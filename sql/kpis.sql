@@ -68,3 +68,54 @@ SELECT
     ROUND(100.0 * tip_revenue / NULLIF(net_revenue, 0), 2) AS tips_share_pct
 FROM revenue;
 
+-- 5. Paid-media efficiency. Currency is MXN; these metrics do not require attribution.
+SELECT
+    ad_id,
+    platform,
+    placements,
+    spend,
+    currency,
+    views,
+    reach,
+    profile_visits,
+    link_clicks,
+    external_link_taps,
+    follows,
+    ROUND(1000.0 * spend / NULLIF(views, 0), 2) AS cpm,
+    ROUND(spend / NULLIF(profile_visits, 0), 2) AS cost_per_profile_visit,
+    ROUND(spend / NULLIF(external_link_taps, 0), 2) AS cost_per_external_link_tap,
+    ROUND(spend / NULLIF(follows, 0), 2) AS cost_per_follow,
+    ROUND(100.0 * link_clicks / NULLIF(views, 0), 2) AS link_click_rate_pct,
+    attribution_status
+FROM paid_ads;
+
+-- 6. Organic TikTok post benchmark.
+SELECT
+    content_id,
+    views,
+    likes + comments + shares + saves AS interactions,
+    ROUND(
+        100.0 * (likes + comments + shares + saves) / NULLIF(views, 0),
+        2
+    ) AS engagement_rate_pct,
+    new_followers,
+    ROUND(100.0 * new_followers / NULLIF(views, 0), 2) AS follower_conversion_pct,
+    ROUND(watch_time_seconds / 3600.0, 2) AS watch_time_hours,
+    traffic_for_you_pct
+FROM content_metrics;
+
+-- 7. Attribution guardrail: the funnel revenue is not directly tied to the ad.
+SELECT
+    paid_ads.ad_id,
+    paid_ads.attributed_signups,
+    paid_ads.attributed_revenue,
+    paid_ads.attributed_revenue_currency,
+    external_funnel.metric_value AS total_funnel_net_revenue,
+    external_funnel.unit AS total_funnel_revenue_currency,
+    'Do not calculate ROAS until attribution and currency normalization are available' AS interpretation
+FROM paid_ads
+JOIN campaign_metrics AS external_funnel
+    ON external_funnel.campaign_id = paid_ads.campaign_id
+WHERE external_funnel.platform = 'external_funnel'
+  AND external_funnel.metric_name = 'net_revenue';
+
