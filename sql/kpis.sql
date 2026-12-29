@@ -119,3 +119,24 @@ JOIN campaign_metrics AS external_funnel
 WHERE external_funnel.platform = 'external_funnel'
   AND external_funnel.metric_name = 'net_revenue';
 
+-- 8. Facebook organic reach and retention signals.
+WITH facebook_metrics AS (
+    SELECT
+        MAX(CASE WHEN metric_name = 'content_views' THEN metric_value END) AS views,
+        MAX(CASE WHEN metric_name = 'three_second_plays' THEN metric_value END) AS three_second_plays,
+        MAX(CASE WHEN metric_name = 'one_minute_plays' THEN metric_value END) AS one_minute_plays,
+        MAX(CASE WHEN metric_name = 'watch_time_seconds' THEN metric_value END) AS watch_time_seconds,
+        MAX(CASE WHEN metric_name = 'views_from_non_followers_pct' THEN metric_value END) AS non_follower_views_pct,
+        MAX(CASE WHEN metric_name = 'content_views' THEN comparison_growth_pct END) AS view_growth_pct
+    FROM campaign_metrics
+    WHERE platform = 'facebook'
+)
+SELECT
+    views,
+    three_second_plays,
+    one_minute_plays,
+    ROUND(watch_time_seconds / 3600.0, 2) AS watch_time_hours,
+    non_follower_views_pct,
+    view_growth_pct
+FROM facebook_metrics;
+
